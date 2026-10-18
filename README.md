@@ -84,19 +84,48 @@ A tournament simulation and decision-optimization system combining a hierarchica
 
 ---
 
-## Engineering Experience
+## Internship Experience
 
-### OCP Group — Data & Full-Stack Engineering
-**Morocco · 2026**
+### OCP Group — Data Engineering & Full-Stack Development Intern
+**Khouribga, Morocco · 2026**  
+*Python · Pandas · Django · REST APIs · React · TypeScript · Excel · Power BI · Docker*
 
-Contributed to an internal HR and training platform spanning Excel data ingestion, data normalization and reconciliation, Django APIs, React/TypeScript workflows, document generation, attendance tracking, and operational reporting.
+Contributed to the development of an internal HR and training-management platform supporting operational workflows for training teams.
 
-### Safran — Data Analyst & Full-Stack Developer
-**Temara, Morocco · March–September 2024**
+**Data Engineering & Data Quality**
+- Built and maintained data-ingestion and transformation workflows for structured Excel workbooks used in HR and training operations.
+- Standardized and reconciled organizational and planning data, with validation rules to flag inconsistencies and suspicious values for review.
+- Consolidated information from planning, attendance, and training-related files into datasets used by downstream application workflows and reporting.
+- Implemented business-rule calculations for training-duration indicators and workload reporting, keeping derived metrics consistent across views and exports.
 
-- Built ETL flows from SQL sources into Power BI reporting.
-- Developed REST API components and internal C# application functionality.
-- Worked with SQL, DAX, KPI reporting, and production-data processing.
+**Full-Stack Development**
+- Developed and maintained Django backend functionality and REST API workflows for operational training-management features.
+- Contributed to React and TypeScript interfaces for managing agents, training plans, allocations, attendance, and evaluations.
+- Worked on automated document generation, including training convocations, alongside email-related workflow automation.
+- Supported the generation of structured Excel outputs and operational reports for users.
+
+**Delivery & Integration**
+- Worked across data processing, backend services, frontend workflows, and reporting rather than treating them as isolated components.
+- Contributed to packaging and application delivery, including Docker-related deployment work.
+
+### Safran — Data Engineering & Full-Stack Development Intern
+**Temara, Morocco · March–September 2024**  
+*SQL · Power BI · DAX · ETL · C# · REST APIs*
+
+Worked across data preparation, business intelligence, and internal application development in a production-oriented environment.
+
+**Data Engineering & Business Intelligence**
+- Built and maintained ETL workflows from SQL data sources into Power BI, transforming source data into analysis-ready reporting datasets.
+- Wrote and refined complex SQL queries to extract, combine, and prepare operational data for analysis.
+- Developed and maintained Power BI reports and DAX measures for KPI tracking and business reporting.
+- Supported production-data processing and helped validate reporting outputs for consistency and usability.
+
+**Full-Stack & API Development**
+- Developed REST API components and C# application functionality for internal business workflows.
+- Connected data-oriented workflows with application features, helping support the movement and use of information across systems.
+- Collaborated across database, reporting, and application layers to address operational requirements.
+
+**Core contribution:** combining data pipelines and BI with backend/API and application development to deliver practical internal tools.
 
 ---
 
