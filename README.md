@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#featured-engineering-project">Featured project</a> ·
+  <a href="#featured-engineering-projects">Featured projects</a> ·
   <a href="#professional-experience">Experience</a> ·
   <a href="#masters-research">Research</a> ·
   <a href="#selected-projects">Projects</a> ·
@@ -26,7 +26,7 @@
 
 ---
 
-## Featured engineering project
+## Featured engineering projects
 
 ### [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
 
@@ -42,7 +42,21 @@ An independently implemented, synthetic-data portfolio project demonstrating end
 
 **[Live dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source and documentation](https://github.com/AbdellahKah/logistics-data-engineering-platform) · [Release v0.3.1](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1)**
 
-The demonstration uses fabricated data and newly written code, not former employers' production systems.
+### [Enterprise Training Management Platform](https://github.com/AbdellahKah/enterprise-training-management-platform)
+
+[![CI](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml) [![Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)
+
+An independent full-stack training management demonstration combining transactional employee imports, session planning, constrained training allocation, attendance, evaluations and departmental reporting.
+
+**Django REST Framework · React · TypeScript · PostgreSQL · SciPy/HiGHS · Excel · PDF**
+
+- 43 local automated tests passed (29 standalone, 14 Django); backend, frontend and PostgreSQL CI passed.
+- Greedy and mixed-integer optimization benchmark: 110 of 120 seats filled (91.7%), with maximum occupancy certified by HiGHS for the synthetic scenario.
+- CSV/XLSX ingestion, allocation preview and commit, Excel reporting and PDF invitations.
+
+**[Static dashboard preview](https://abdellahkah.github.io/enterprise-training-management-platform/demo/) · [Source and documentation](https://github.com/AbdellahKah/enterprise-training-management-platform) · [Release v1.0.0](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)**
+
+Both demonstrations use fabricated data and newly written code, not former employers' production systems.
 
 ---
 
@@ -140,6 +154,7 @@ The study examines solution quality and generalization limits, including cases w
 
 | Project | What it demonstrates |
 | :--- | :--- |
+| **[Enterprise Training Management Platform](https://github.com/AbdellahKah/enterprise-training-management-platform)** | Django, React, PostgreSQL, constrained allocation and mathematical optimization. |
 | **[PharmaManager](https://github.com/AbdellahKah/pharma-manager)** | Pharmacy management application with Django REST Framework, PostgreSQL, React/Vite, Swagger and containerized deployment. |
 | **[JobAgent-AI](https://github.com/AbdellahKah/JobAgent-AI)** · MIT | AI-assisted job discovery, profile-aware relevance scoring, SQLite application tracking and cover-letter generation using FastAPI, React and Gemini. |
 
