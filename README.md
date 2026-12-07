@@ -99,6 +99,12 @@ The study examines solution quality and generalization limits, including cases w
 
 ### Data engineering & analytics
 
+#### Featured project — [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
+
+An independent synthetic-data demonstration of logistics ETL, CRM and commercial analytics, parcel exception monitoring and BI reporting. Built with Python, PostgreSQL 16, Docker, paginated mock REST APIs and typed SQL views. Validated with 15 local automated tests and successful remote CI across Python 3.10, Python 3.12 and PostgreSQL 16.
+
+[Explore the live dashboard →](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source code and documentation →](https://github.com/AbdellahKah/logistics-data-engineering-platform)
+
 | Project | What it demonstrates |
 | :--- | :--- |
 | **[Automated Data Cleaning Pipeline](https://github.com/AbdellahKah/Automated-Data-Cleaning-Pipeline)** | Automated cleaning and transformation of Johns Hopkins COVID-19 time-series data, missing-value handling, derived metrics and Power BI integration. |
