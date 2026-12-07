@@ -2,11 +2,11 @@
 
 **Data Engineer & Full-Stack Developer · ML Engineer · Applied Mathematics**
 
-I build data workflows and analytical applications, and apply statistical learning, stochastic simulation, and optimization to complex problems. My background combines hands-on engineering experience with rigorous mathematical modeling.
+I build end-to-end data pipelines, automated reporting systems, and full-stack applications that turn operational data into actionable information. My experience spans logistics, industrial operations, and training management, with an applied mathematics background in machine learning, stochastic simulation, and optimization.
 
-- **Professional experience:** OCP Group and Safran
-- **Core strengths:** Python · SQL · ETL/ELT · BI · APIs · Machine Learning
-- **Education:** M.Sc. Applied Mathematics, FST Settat — final stage; thesis defense planned for late 2026
+- **Professional experience:** Speedaf Express · OCP Group · Safran
+- **Core strengths:** Python · SQL · ETL/ELT · PostgreSQL · Power BI · Docker · APIs · Full-Stack Development · Machine Learning
+- **Education:** M.Sc. Applied Mathematics, FST Settat — final stage; thesis defense planned for January 2027
 - **Location:** Morocco
 - **Languages:** Arabic · French (B2) · English (C1)
 
@@ -17,6 +17,27 @@ I build data workflows and analytical applications, and apply statistical learni
 ---
 
 ## Internship Experience
+
+### Speedaf Express — Data Engineering & Business Intelligence Intern
+**Casablanca, Morocco · November–December 2026**  
+*Python · SQL · PostgreSQL · Power BI · DAX · Excel · Docker · Playwright*
+
+Designed data pipelines, automated reporting workflows, and operational monitoring tools for commercial and logistics teams.
+
+**Data Engineering & CRM Analytics**
+- Developed a Python ETL pipeline integrating CRM API data into PostgreSQL, with containerized execution, scheduled synchronization, and historical snapshots.
+- Implemented data-quality checks, lead deduplication, ownership attribution, and daily/weekly KPI calculations for commercial activity and conversion tracking.
+- Prepared validated, analysis-ready SQL datasets and views for Power BI reporting.
+
+**Commercial Performance & Reporting Automation**
+- Built automated Excel reporting and Power BI dashboards from operational parcel exports, covering individual and team performance, sales targets, customer acquisition, and period-over-period comparisons.
+- Implemented salesperson and team mappings, reconciliation checks, bilingual reporting layouts, and recurring report-generation workflows.
+
+**Logistics & Operational Monitoring**
+- Developed a parcel-monitoring workflow that reconciles multiple operational exports, tracks scan histories, and flags parcels exceeding a 48-hour inactivity threshold.
+- Designed reporting for delivery exceptions, lost and damaged parcels, and affected customers, with traceability and validation across operational and commercial datasets.
+
+*Internal systems and company datasets are not included in this public portfolio.*
 
 ### OCP Group — Data Engineering & Full-Stack Development Intern
 **Khouribga, Morocco · 2026**  
@@ -61,16 +82,14 @@ Worked across data preparation, business intelligence, and internal application 
 
 ---
 
----
-
 ## Selected Projects
 
-### 1. Deep Reinforcement Learning for the Traveling Salesperson Problem
-**Master's thesis · Python · PyTorch · Combinatorial Optimization**
+### 1. [Deep Reinforcement Learning for the Traveling Salesperson Problem](https://github.com/AbdellahKah/tsp-drl-pfe)
+**Master's thesis · Python · PyTorch · Reinforcement Learning · Combinatorial Optimization**
 
-Research on policy learning for the Euclidean TSP using an attention-based Pointer Network encoder–decoder, REINFORCE, and a learned baseline. The experimental study benchmarks learned solutions against heuristic and metaheuristic methods across instances with 20, 50, and 100 cities.
+Implemented and evaluated an LSTM-based Pointer Network trained with REINFORCE and a learned baseline for the Euclidean TSP. Three independent models were trained on 20-city instances and evaluated on 20, 50, and 100 cities using greedy and best-of-512 decoding, with comparisons against Nearest Neighbour, 2-opt, and Ant Colony Optimization.
 
-*Research and evaluation are ongoing; this section describes the methodology, not a claim that the learned policy outperforms classical heuristics.*
+The public repository includes selected model checkpoints, experimental notebooks, inference and verification scripts, tests, aggregated results, reproducibility documentation, and the thesis. The results examine both solution quality and generalization limits; classical heuristics remain competitive or superior on the tested instances.
 
 ### 2. [F1 Pit Stop Strategy — ML Pipeline](https://github.com/AbdellahKah/f1-pitstop-strategy)
 **Python · LightGBM · XGBoost · CatBoost · scikit-learn · SciPy**
@@ -109,6 +128,10 @@ A probabilistic tournament simulation and decision-optimization study built arou
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
+
+ETL/ELT · REST API ingestion · Data modeling · SQL views · Data quality and reconciliation · Scheduled pipelines · KPI reporting
 
 **Machine Learning & Scientific Computing**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -126,8 +149,10 @@ A probabilistic tournament simulation and decision-optimization study built arou
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+REST APIs · Django REST Framework · Browser automation · Containerized applications · Git/GitHub · Linux/WSL
 
 ---
 
@@ -136,16 +161,13 @@ A probabilistic tournament simulation and decision-optimization study built arou
 - **[PharmaManager](https://github.com/AbdellahKah/pharma-manager)** — pharmacy management application built with Django REST Framework, PostgreSQL, React/Vite, and container tooling.
 - **[Automated Data Cleaning Pipeline](https://github.com/AbdellahKah/Automated-Data-Cleaning-Pipeline)** — data cleaning and transformation workflow with missing-value handling, standardization, derived metrics, and Power BI integration.
 - **[Blackjack Monte Carlo](https://github.com/AbdellahKah/BlackJack_MonteCarlo)** — stochastic simulator exploring card counting, Kelly-style bet sizing, bankroll dynamics, and risk.
-- **[OCP Formation Installer](https://github.com/AbdellahKah/OCP-Formation-Installer)** — Windows installer distribution for an internal training platform.
-
----
 
 ---
 
 ## Education & Certifications
 
 **M.Sc. Applied Mathematics — FST Settat**  
-2024–2026 · Final stage  
+2024–2026 (coursework) · Thesis defense planned for January 2027  
 Focus areas: stochastic calculus, statistical learning, numerical optimization, time-series modeling, and data analysis.
 
 Selected certifications:
@@ -155,8 +177,6 @@ Selected certifications:
 - ALX AICE Certified (2024)
 - EF SET English C1 (2023)
 - MATLAB Certified — MathWorks (2022)
-
----
 
 ---
 
