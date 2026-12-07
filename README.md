@@ -16,12 +16,33 @@
 </p>
 
 <p align="center">
+  <a href="#featured-engineering-project">Featured project</a> ·
   <a href="#professional-experience">Experience</a> ·
   <a href="#masters-research">Research</a> ·
   <a href="#selected-projects">Projects</a> ·
   <a href="#technical-toolkit">Skills</a> ·
   <a href="#education--certifications">Education</a>
 </p>
+
+---
+
+## Featured engineering project
+
+### [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
+
+[![CI](https://github.com/AbdellahKah/logistics-data-engineering-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/logistics-data-engineering-platform/actions/workflows/ci.yml) [![Release](https://img.shields.io/badge/Release-v0.3.1-2563eb)](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1) [![Live dashboard](https://img.shields.io/badge/Live_demo-Dashboard-238636)](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/)
+
+An independently implemented, synthetic-data portfolio project demonstrating end-to-end logistics data engineering: paginated REST ingestion, data-quality controls, CRM snapshot analytics, commercial reporting, parcel exception monitoring and transactional database publication.
+
+**Python · PostgreSQL 16 · SQL · Docker · REST API · Power BI integration · Excel · GitHub Actions**
+
+- 15 local automated tests passed, including PostgreSQL integration; remote CI passed on Python 3.10, Python 3.12 and PostgreSQL 16.
+- Eight typed SQL analytical views and 342 reconciled analytical rows across four synthetic reporting datasets.
+- Public static dashboard, reproducible local demo and documented metric definitions.
+
+**[Live dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source and documentation](https://github.com/AbdellahKah/logistics-data-engineering-platform) · [Release v0.3.1](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1)**
+
+The demonstration uses fabricated data and newly written code, not former employers' production systems.
 
 ---
 
@@ -99,14 +120,9 @@ The study examines solution quality and generalization limits, including cases w
 
 ### Data engineering & analytics
 
-#### Featured project — [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
-
-An independent synthetic-data demonstration of logistics ETL, CRM and commercial analytics, parcel exception monitoring and BI reporting. Built with Python, PostgreSQL 16, Docker, paginated mock REST APIs and typed SQL views. Validated with 15 local automated tests and successful remote CI across Python 3.10, Python 3.12 and PostgreSQL 16.
-
-[Explore the live dashboard →](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source code and documentation →](https://github.com/AbdellahKah/logistics-data-engineering-platform)
-
 | Project | What it demonstrates |
 | :--- | :--- |
+| **[Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)** | Independent ETL and BI demonstration; [live dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/). |
 | **[Automated Data Cleaning Pipeline](https://github.com/AbdellahKah/Automated-Data-Cleaning-Pipeline)** | Automated cleaning and transformation of Johns Hopkins COVID-19 time-series data, missing-value handling, derived metrics and Power BI integration. |
 | **[Online Retail](https://github.com/AbdellahKah/online-retail)** | Retail data project. |
 
