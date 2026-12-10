@@ -1,240 +1,116 @@
-<h1 align="center">Abdellah Kahlaoui</h1>
+# Abdellah Kahlaoui
 
-<p align="center">
-  <strong>Data Engineer · Business Intelligence · Full-Stack Development</strong><br/>
-  Applied Mathematics &amp; Machine Learning
-</p>
+**Data Engineer | Business Intelligence & Applied Mathematics**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kahabdu1808"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
-  <a href="mailto:kahlaouiabdellah6@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
-  <a href="https://github.com/AbdellahKah"><img alt="GitHub member since August 2024" src="https://img.shields.io/badge/GitHub_Member-Since_August_2024-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
-</p>
+Data Platforms · Full-Stack Engineering · Machine Learning & Optimization
 
-<p align="center">
-  Morocco · Open to Data Engineering, BI, Software Engineering and Applied ML opportunities
-</p>
-
-<p align="center">
-  <a href="#featured-engineering-projects">Featured projects</a> ·
-  <a href="#professional-experience">Experience</a> ·
-  <a href="#masters-research">Research</a> ·
-  <a href="#selected-projects">Projects</a> ·
-  <a href="#technical-toolkit">Skills</a> ·
-  <a href="#education--certifications">Education</a>
-</p>
-
----
-
-## Featured engineering projects
-
-### [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
-
-[![CI](https://github.com/AbdellahKah/logistics-data-engineering-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/logistics-data-engineering-platform/actions/workflows/ci.yml) [![Release](https://img.shields.io/badge/Release-v0.3.1-2563eb)](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1) [![Live dashboard](https://img.shields.io/badge/Live_demo-Dashboard-238636)](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/)
-
-An independently implemented, synthetic-data portfolio project demonstrating end-to-end logistics data engineering: paginated REST ingestion, data-quality controls, CRM snapshot analytics, commercial reporting, parcel exception monitoring and transactional database publication.
-
-**Python · PostgreSQL 16 · SQL · Docker · REST API · Power BI integration · Excel · GitHub Actions**
-
-- 15 local automated tests passed, including PostgreSQL integration; remote CI passed on Python 3.10, Python 3.12 and PostgreSQL 16.
-- Eight typed SQL analytical views and 342 reconciled analytical rows across four synthetic reporting datasets.
-- Public static dashboard, reproducible local demo and documented metric definitions.
-
-**[Live dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source and documentation](https://github.com/AbdellahKah/logistics-data-engineering-platform) · [Release v0.3.1](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1)**
-
-### [Enterprise Training Management Platform](https://github.com/AbdellahKah/enterprise-training-management-platform)
-
-[![CI](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml) [![Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)
-
-An independent full-stack training management demonstration combining transactional employee imports, session planning, constrained training allocation, attendance, evaluations and departmental reporting.
-
-**Django REST Framework · React · TypeScript · PostgreSQL · SciPy/HiGHS · Excel · PDF**
-
-- 43 local automated tests passed (29 standalone, 14 Django); backend, frontend and PostgreSQL CI passed.
-- Greedy and mixed-integer optimization benchmark: 110 of 120 seats filled (91.7%), with maximum occupancy certified by HiGHS for the synthetic scenario.
-- CSV/XLSX ingestion, allocation preview and commit, Excel reporting and PDF invitations.
-
-**[Static dashboard preview](https://abdellahkah.github.io/enterprise-training-management-platform/demo/) · [Source and documentation](https://github.com/AbdellahKah/enterprise-training-management-platform) · [Release v1.0.0](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)**
-
-Both demonstrations use fabricated data and newly written code, not former employers' production systems.
-
----
+[LinkedIn](https://www.linkedin.com/in/kahabdu1808) · [Email](mailto:kahlaouiabdellah6@gmail.com) · [Repositories](https://github.com/AbdellahKah?tab=repositories)
 
 ## About me
 
-I build reliable data pipelines, analytical systems and full-stack applications that solve operational problems. My internship experience spans logistics, industrial operations and training management, with a foundation in applied mathematics, statistical learning and numerical optimization.
+I design data pipelines, analytical platforms and business applications that turn operational data into reliable decision-making tools.
 
-- **Data engineering:** API ingestion, ETL/ELT, relational databases, scheduled synchronization and data-quality controls.
-- **Business intelligence:** dimensional reporting datasets, KPI definitions, automated reporting and Power BI dashboards.
-- **Software engineering:** backend services, REST APIs, web interfaces and containerized deployment.
-- **Applied machine learning:** reproducible experiments, statistical simulation, deep reinforcement learning and optimization.
+My background combines professional experience in logistics and industrial environments with a Master's specialization in applied mathematics, statistical learning and numerical optimization.
 
-**Previous internships:** Speedaf Express · OCP Group · Safran  
-**Education:** M.Sc. Applied Mathematics, FST Settat — defense planned for January 2027  
-**Languages:** Arabic · French (B2) · English (C1)
+**Experience:** Speedaf Express · OCP Group · Safran
 
-## Professional experience
+**Education:** Master's in Applied Mathematics — FST Settat. Thesis defense scheduled for January 2027.
 
-### Speedaf Express — Data Engineering & Business Intelligence Intern
-*Casablanca, Morocco · November–December 2026*
+**Based in Morocco | Open to engineering opportunities.**
 
-**Python · SQL · PostgreSQL · Power BI · DAX · Excel · Docker · Playwright**
+## Featured engineering projects
 
-- Developed a containerized CRM-to-PostgreSQL ETL pipeline with scheduled synchronization, historical snapshots, lead deduplication and data-quality validation.
-- Built daily and weekly commercial performance reporting, including salesperson/team attribution, customer acquisition, targets and period-over-period comparisons.
-- Implemented SQL views and validated reporting datasets for Power BI, with reconciliation checks and bilingual Excel outputs.
-- Developed parcel exception monitoring by reconciling scan histories and operational exports, including a 48-hour inactivity rule and lost/damaged parcel reporting.
+### 01 — [Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)
 
-### OCP Group — Data Engineering & Full-Stack Development Intern
-*Khouribga, Morocco · 2026*
+End-to-end data engineering platform covering REST API ingestion, data validation, CRM snapshot analytics, commercial performance and parcel exception monitoring.
 
-**Python · Pandas · Django · REST APIs · React · TypeScript · Excel · Power BI · Docker**
+**15 tests passed · 8 SQL views · 342 reconciled rows**
 
-- Contributed to an internal HR and training-management platform spanning data ingestion, backend services, frontend workflows and operational reporting.
-- Standardized and reconciled Excel-based organizational, planning, attendance and training datasets; implemented validation and business-rule calculations.
-- Developed Django/REST API functionality and React/TypeScript interfaces for agents, training plans, allocations, attendance and evaluations.
-- Worked on automated training convocations, email-related workflows, structured Excel exports and application packaging/deployment.
+Python · PostgreSQL · SQL · Docker · REST APIs · Power BI
 
-### Safran — Data Engineering & Full-Stack Development Intern
-*Temara, Morocco · March–September 2024*
+[Dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/) · [Source code](https://github.com/AbdellahKah/logistics-data-engineering-platform) · [Release v0.3.1](https://github.com/AbdellahKah/logistics-data-engineering-platform/releases/tag/v0.3.1)
 
-**SQL · Power BI · DAX · ETL · C# · REST APIs**
+### 02 — [Enterprise Training Management Platform](https://github.com/AbdellahKah/enterprise-training-management-platform)
 
-- Built and maintained ETL workflows from SQL data sources into Power BI, preparing operational data for analysis and KPI reporting.
-- Developed complex SQL queries, Power BI reports and DAX measures, with consistency checks on reporting outputs.
-- Developed REST API components and C# application functionality supporting internal business workflows.
+Full-stack application integrating employee data ingestion, training management, constrained allocation, attendance and departmental analytics.
 
-*Company datasets, internal systems and proprietary application code are not included in this public portfolio.*
+**43 tests passed · 91.7% seat occupancy · MILP optimization**
 
----
+Django · React · TypeScript · PostgreSQL · SciPy/HiGHS
+
+[Dashboard preview](https://abdellahkah.github.io/enterprise-training-management-platform/demo/) · [Source code](https://github.com/AbdellahKah/enterprise-training-management-platform) · [Release v1.0.0](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)
+
+*Both platforms are independent portfolio implementations using synthetic data. Metrics refer to documented demo and validation scenarios.*
 
 ## Master's research
 
 ### [Deep Reinforcement Learning for the Traveling Salesperson Problem](https://github.com/AbdellahKah/tsp-drl-pfe)
 
-**M.Sc. Applied Mathematics · FST Settat, Hassan I University**
+LSTM Pointer Network trained using REINFORCE with a learned baseline, evaluated against classical optimization heuristics.
 
-Implemented an LSTM encoder-decoder Pointer Network trained with REINFORCE and a learned baseline to solve the Euclidean Traveling Salesperson Problem (TSP).
+- Three independent training runs.
+- Evaluation on 20, 50 and 100-city instances.
+- Comparison with Nearest Neighbour, 2-opt and Ant Colony Optimization.
+- Reproducible checkpoints, inference scripts and experimental results.
 
-| Experimental design | Details |
-| :--- | :--- |
-| Training | Three independent runs on 20-city instances |
-| Evaluation | 20, 50 and 100 cities |
-| Decoding | Greedy and best-of-512 sampling |
-| Classical baselines | Nearest Neighbour, 2-opt, Ant Colony Optimization |
-| Reproducibility | Checkpoints, inference and verification scripts, tests, notebooks and aggregated results |
+Python · PyTorch · Reinforcement Learning · Combinatorial Optimization
 
-The study examines solution quality and generalization limits, including cases where classical heuristics remain competitive or outperform the learned approach.
+[Research repository](https://github.com/AbdellahKah/tsp-drl-pfe) · [Thesis PDF](https://github.com/AbdellahKah/tsp-drl-pfe/blob/main/thesis/main.pdf)
 
-**Stack:** Python · PyTorch · Reinforcement Learning · Combinatorial Optimization
+## Professional experience
 
-[Explore research code, results and documentation →](https://github.com/AbdellahKah/tsp-drl-pfe)
+**Speedaf Express** — Data Engineering & Business Intelligence Intern
+
+CRM data pipelines, commercial performance analytics, automated reporting and logistics exception monitoring.
+
+**OCP Group** — Data Engineering & Full-Stack Development Intern
+
+Training management applications, data integration, REST APIs, allocation workflows and operational reporting.
+
+**Safran** — Data Engineering & Full-Stack Development Intern
+
+SQL-based ETL workflows, Power BI dashboards, DAX measures, REST APIs and C# application development.
 
 ## Selected projects
 
-### Data engineering & analytics
+### Data Engineering & Analytics
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| **[Logistics Data Engineering Platform](https://github.com/AbdellahKah/logistics-data-engineering-platform)** | Independent ETL and BI demonstration; [live dashboard](https://abdellahkah.github.io/logistics-data-engineering-platform/demo/). |
-| **[Automated Data Cleaning Pipeline](https://github.com/AbdellahKah/Automated-Data-Cleaning-Pipeline)** | Automated cleaning and transformation of Johns Hopkins COVID-19 time-series data, missing-value handling, derived metrics and Power BI integration. |
-| **[Online Retail](https://github.com/AbdellahKah/online-retail)** | Retail data project. |
+- [Automated Data Cleaning Pipeline](https://github.com/AbdellahKah/Automated-Data-Cleaning-Pipeline) — Python ETL and Power BI integration.
 
-### Machine learning & quantitative modeling
+### Machine Learning & Quantitative Modeling
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| **[F1 Pit Stop Strategy](https://github.com/AbdellahKah/f1-pitstop-strategy)** · MIT | Next-lap pit-stop classification using LightGBM, XGBoost and CatBoost; fold-aware augmentation, feature engineering, out-of-fold validation and model blending. Reported OOF ROC-AUC: **0.952266**. |
-| **[Neural Volatility Calibrator](https://github.com/AbdellahKah/neural-vol-calibrator)** · MIT | Neural calibration of Heston and SABR stochastic-volatility models, synthetic implied-volatility surfaces and comparison with a SciPy numerical baseline. In progress. |
-| **[Monte Carlo Statistical Modeling](https://github.com/AbdellahKah/monte-carlo-statistical-modeling)** · MIT | Distribution sampling, goodness-of-fit tests, central limit theorem convergence and Black–Scholes option pricing simulations. |
-| **[World Cup 2026 Predictor](https://github.com/AbdellahKah/worldcup-2026-predictor)** · MIT | Bayesian football modeling, hierarchical Dixon–Coles scoring, rating updates and Monte Carlo tournament simulations. A computational modeling case study, not a claim of validated predictive accuracy. |
-| **[Blackjack Monte Carlo](https://github.com/AbdellahKah/BlackJack_MonteCarlo)** · MIT | Stochastic simulation of card-counting strategies, Kelly-style sizing, bankroll dynamics and risk. |
+- [F1 Pit Stop Strategy](https://github.com/AbdellahKah/f1-pitstop-strategy) — Gradient boosting ensemble, reported OOF ROC-AUC of 0.952266.
+- [Monte Carlo Statistical Modeling](https://github.com/AbdellahKah/monte-carlo-statistical-modeling) — Statistical simulation and derivative pricing.
+- [Neural Volatility Calibrator](https://github.com/AbdellahKah/neural-vol-calibrator) — Heston and SABR calibration research in progress.
+- [World Cup 2026 Simulator](https://github.com/AbdellahKah/worldcup-2026-predictor) — Bayesian modeling and tournament simulation.
 
-### Full-stack & AI applications
+### Software Engineering & AI
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| **[Enterprise Training Management Platform](https://github.com/AbdellahKah/enterprise-training-management-platform)** | Django, React, PostgreSQL, constrained allocation and mathematical optimization. |
-| **[PharmaManager](https://github.com/AbdellahKah/pharma-manager)** | Pharmacy management application with Django REST Framework, PostgreSQL, React/Vite, Swagger and containerized deployment. |
-| **[JobAgent-AI](https://github.com/AbdellahKah/JobAgent-AI)** · MIT | AI-assisted job discovery, profile-aware relevance scoring, SQLite application tracking and cover-letter generation using FastAPI, React and Gemini. |
+- [PharmaManager](https://github.com/AbdellahKah/pharma-manager) — Full-stack pharmacy management application.
+- [JobAgent-AI](https://github.com/AbdellahKah/JobAgent-AI) — AI-assisted job discovery and application tracking.
 
-[Browse all public repositories →](https://github.com/AbdellahKah?tab=repositories)
+## Technical expertise
 
----
+**Data Engineering & BI:** Python · SQL · PostgreSQL · Pandas · Power BI · DAX · Excel · ETL/ELT
 
-## Technical toolkit
+**Machine Learning & Optimization:** PyTorch · scikit-learn · NumPy · SciPy · LightGBM · XGBoost · PyMC
 
-**Data engineering & business intelligence**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-ETL/ELT · API ingestion · Data modeling · SQL views · Data quality · Reconciliation · Scheduled pipelines · KPI reporting
-
-**Machine learning & scientific computing**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-3776AB?style=flat-square)
-![LightGBM](https://img.shields.io/badge/LightGBM-249B73?style=flat-square)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
-![PyMC](https://img.shields.io/badge/PyMC-4B0082?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-Statistical learning · Monte Carlo simulation · Bayesian modeling · Deep reinforcement learning · Numerical optimization · Model evaluation
-
-**Application engineering & developer tools**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-
-REST APIs · Django REST Framework · Browser automation · Containerized applications · Git/GitHub · Linux/WSL
+**Software Engineering & DevOps:** Django · FastAPI · React · TypeScript · C# · Docker · Git · Linux · CI/CD
 
 ## Education & certifications
 
-**M.Sc. Applied Mathematics — Faculty of Sciences and Techniques, Settat (FST Settat)**  
-2024–2026 coursework · Thesis defense planned for January 2027
+**Master's in Applied Mathematics**
 
-Focus: stochastic calculus, statistical learning, numerical optimization, time-series modeling and data analysis.
+FST Settat — Hassan I University
 
-<details>
-<summary><strong>Selected certifications</strong></summary>
+Statistical learning, stochastic processes, numerical optimization and data analysis.
 
-- Fundamentals of Quantitative Modeling — Coursera (2026)
-- Introduction to Financial Engineering & Risk Management — Coursera (2026)
-- Neural Networks and Deep Learning — Coursera (2026)
-- ALX AICE Certified (2024)
-- EF SET English C1 (2023)
-- MATLAB Certified — MathWorks (2022)
+Selected certifications: Quantitative Modeling · Financial Engineering & Risk Management · Neural Networks and Deep Learning · MATLAB · EF SET English C1.
 
-</details>
-
-## Open source & collaboration
-
-My MIT-licensed projects cover machine learning, quantitative modeling and AI-assisted applications. Feedback, reproducibility improvements, bug reports and substantive contributions are welcome through the relevant repositories. Other public repositories have their own licensing status; check the individual repository before reusing code.
-
-I am interested in contributing to the wider Python data and scientific computing ecosystem, particularly data validation, reproducibility and developer tooling.
+Languages: Arabic · French (B2) · English (C1)
 
 ---
 
-<p align="center">
-  <strong>Let's connect.</strong><br/>
-  <a href="https://www.linkedin.com/in/kahabdu1808">LinkedIn</a> ·
-  <a href="mailto:kahlaouiabdellah6@gmail.com">Email</a> ·
-  <a href="https://github.com/AbdellahKah?tab=repositories">GitHub repositories</a>
-</p>
+**Building reliable data systems and mathematically grounded solutions.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/kahabdu1808) · [Explore all repositories](https://github.com/AbdellahKah?tab=repositories)
